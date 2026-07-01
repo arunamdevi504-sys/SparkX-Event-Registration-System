@@ -1,0 +1,706 @@
+/* =========================================
+   GOOGLE FONT
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================================
+   RESET
+========================================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#eef4fb;
+    color:#333;
+    padding:30px;
+    transition:0.4s;
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    background:#ffffff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+header{
+    background:linear-gradient(135deg,#1565c0,#0d47a1);
+    color:white;
+    padding:40px;
+    text-align:center;
+    position:relative;
+}
+
+.hero h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.tagline{
+    font-size:20px;
+    margin-bottom:15px;
+    font-style:italic;
+}
+
+.hero h3{
+    font-size:26px;
+    font-weight:500;
+}
+
+/* =========================================
+   HEADER INFO BOXES
+========================================= */
+
+.hero-info{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:35px;
+    flex-wrap:wrap;
+}
+
+.info-box{
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(10px);
+    padding:20px;
+    width:180px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.info-box:hover{
+    transform:translateY(-5px);
+    background:rgba(255,255,255,.25);
+}
+
+.info-box h4{
+    margin-bottom:10px;
+    font-size:18px;
+}
+
+.info-box p{
+    font-size:16px;
+}
+
+/* =========================================
+   THEME BUTTON
+========================================= */
+
+#themeBtn{
+    margin-top:30px;
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#1565c0;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+#themeBtn:hover{
+    transform:scale(1.05);
+}
+
+/* =========================================
+   CARD
+========================================= */
+
+.card{
+    margin:30px;
+    padding:30px;
+    border-radius:15px;
+    background:#f9fbff;
+    border:1px solid #d7e3f5;
+}
+
+.card h2{
+    color:#0d47a1;
+    margin-bottom:25px;
+    border-left:6px solid #1565c0;
+    padding-left:12px;
+}
+
+/* =========================================
+   TABLE
+========================================= */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table th{
+    width:220px;
+    background:#1565c0;
+    color:white;
+    padding:15px;
+    text-align:left;
+}
+
+table td{
+    padding:15px;
+    border:1px solid #ddd;
+}
+/* =========================================
+   FORM LAYOUT
+========================================= */
+
+.row{
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+    flex-wrap:wrap;
+}
+
+.input-box{
+    flex:1;
+    min-width:280px;
+}
+
+/* =========================================
+   LABELS
+========================================= */
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#0d47a1;
+}
+
+/* =========================================
+   INPUTS
+========================================= */
+
+input,
+select,
+textarea{
+
+    width:100%;
+    padding:14px;
+
+    border:1px solid #cfd8dc;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    background:white;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    border:2px solid #1565c0;
+
+    box-shadow:0 0 10px rgba(21,101,192,.20);
+
+}
+
+/* =========================================
+   TEXTAREA
+========================================= */
+
+textarea{
+
+    resize:none;
+
+}
+
+/* =========================================
+   EVENT INFORMATION CARD
+========================================= */
+
+.event-card{
+
+    margin-top:25px;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    background:#edf5ff;
+
+    border-left:6px solid #1565c0;
+
+}
+
+.event-card h3{
+
+    color:#0d47a1;
+
+    margin-bottom:15px;
+
+}
+
+.event-card p{
+
+    margin:10px 0;
+
+    line-height:1.6;
+
+}
+
+/* =========================================
+   PARTICIPATION
+========================================= */
+
+.radio-group{
+
+    display:flex;
+
+    gap:30px;
+
+    margin:15px 0;
+
+}
+
+.radio-group label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+}
+
+.radio-group input{
+
+    width:auto;
+
+}
+
+/* =========================================
+   TEAM SECTION
+========================================= */
+
+#teamSection{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    background:#f4f9ff;
+
+    border:1px solid #bbdefb;
+
+}
+
+/* =========================================
+   PAYMENT
+========================================= */
+
+.payment-box{
+
+    background:#f8fbff;
+
+    padding:20px;
+
+    border-radius:10px;
+
+}
+
+/* =========================================
+   FILE INPUT
+========================================= */
+
+input[type=file]{
+
+    padding:10px;
+
+    background:white;
+
+}
+
+/* =========================================
+   CHECKBOX
+========================================= */
+
+.checkbox{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-top:20px;
+
+}
+
+.checkbox input{
+
+    width:auto;
+
+    transform:scale(1.2);
+
+}
+/* =========================================
+   FORM LAYOUT
+========================================= */
+
+.row{
+    display:flex;
+    gap:20px;
+    margin-bottom:20px;
+    flex-wrap:wrap;
+}
+
+.input-box{
+    flex:1;
+    min-width:280px;
+}
+
+/* =========================================
+   LABELS
+========================================= */
+
+label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:600;
+    color:#0d47a1;
+}
+
+/* =========================================
+   INPUTS
+========================================= */
+
+input,
+select,
+textarea{
+
+    width:100%;
+    padding:14px;
+
+    border:1px solid #cfd8dc;
+
+    border-radius:10px;
+
+    outline:none;
+
+    font-size:15px;
+
+    transition:.3s;
+
+    background:white;
+
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+
+    border:2px solid #1565c0;
+
+    box-shadow:0 0 10px rgba(21,101,192,.20);
+
+}
+
+/* =========================================
+   TEXTAREA
+========================================= */
+
+textarea{
+
+    resize:none;
+
+}
+
+/* =========================================
+   EVENT INFORMATION CARD
+========================================= */
+
+.event-card{
+
+    margin-top:25px;
+
+    padding:25px;
+
+    border-radius:12px;
+
+    background:#edf5ff;
+
+    border-left:6px solid #1565c0;
+
+}
+
+.event-card h3{
+
+    color:#0d47a1;
+
+    margin-bottom:15px;
+
+}
+
+.event-card p{
+
+    margin:10px 0;
+
+    line-height:1.6;
+
+}
+
+/* =========================================
+   PARTICIPATION
+========================================= */
+
+.radio-group{
+
+    display:flex;
+
+    gap:30px;
+
+    margin:15px 0;
+
+}
+
+.radio-group label{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-weight:500;
+
+    cursor:pointer;
+
+}
+
+.radio-group input{
+
+    width:auto;
+
+}
+
+/* =========================================
+   TEAM SECTION
+========================================= */
+
+#teamSection{
+
+    display:none;
+
+    margin-top:25px;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    background:#f4f9ff;
+
+    border:1px solid #bbdefb;
+
+}
+
+/* =========================================
+   PAYMENT
+========================================= */
+
+.payment-box{
+
+    background:#f8fbff;
+
+    padding:20px;
+
+    border-radius:10px;
+
+}
+
+/* =========================================
+   FILE INPUT
+========================================= */
+
+input[type=file]{
+
+    padding:10px;
+
+    background:white;
+
+}
+
+/* =========================================
+   CHECKBOX
+========================================= */
+
+.checkbox{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    margin-top:20px;
+
+}
+
+.checkbox input{
+
+    width:auto;
+
+    transform:scale(1.2);
+
+}
+
+
+/* =========================================
+   ADMIN DASHBOARD
+========================================= */
+
+.admin-container{
+
+    width:95%;
+    max-width:1400px;
+    margin:40px auto;
+
+}
+
+.admin-container h1{
+
+    text-align:center;
+
+    color:#1565c0;
+
+    margin-bottom:30px;
+
+}
+
+.dashboard-card{
+
+    width:250px;
+
+    margin:0 auto 30px;
+
+    background:linear-gradient(135deg,#1565c0,#0d47a1);
+
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    border-radius:12px;
+
+    box-shadow:0 10px 20px rgba(0,0,0,.2);
+
+}
+
+.dashboard-card h2{
+
+    margin-bottom:10px;
+
+    color:white;
+
+    border:none;
+
+    padding:0;
+
+}
+
+.dashboard-card h3{
+
+    font-size:36px;
+
+}
+
+#registrationTable{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+    background:white;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+}
+
+#registrationTable th{
+
+    background:#1565c0;
+
+    color:white;
+
+    padding:15px;
+
+}
+
+#registrationTable td{
+
+    padding:12px;
+
+    text-align:center;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+#registrationTable tr:hover{
+
+    background:#f4f9ff;
+
+}
+
+.delete-btn{
+
+    background:#e53935;
+
+    color:white;
+
+    border:none;
+
+    padding:8px 15px;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.delete-btn:hover{
+
+    background:#c62828;
+
+}

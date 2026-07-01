@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SparkX 2026 | Event Registration</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<div class="hero">
+
+<h1>🎓 SparkX 2026</h1>
+
+<p class="tagline">
+Innovate • Create • Celebrate
+</p>
+
+<h3>Aditya Degree College, Kakinada</h3>
+
+<div class="hero-info">
+
+<div class="info-box">
+<h4>📅 Date</h4>
+<p>15 August 2026</p>
+</div>
+
+<div class="info-box">
+<h4>📍 Venue</h4>
+<p>College Auditorium</p>
+</div>
+
+<div class="info-box">
+<h4>👥 Participants</h4>
+<p>500+</p>
+</div>
+
+<div class="info-box">
+<h4>🏆 Events</h4>
+<p>10 Competitions</p>
+</div>
+
+</div>
+
+<button id="themeBtn">
+🌙 Dark Mode
+</button>
+
+</div>
+
+</header>
+
+<form id="myForm">
+
+<!-- EVENT DETAILS -->
+
+<section class="card">
+
+<h2>Event Details</h2>
+
+<table>
+
+<tr>
+<th>Event Name</th>
+<td>SparkX 2026</td>
+</tr>
+
+<tr>
+<th>Organized By</th>
+<td>Aditya Degree College, Kakinada</td>
+</tr>
+
+<tr>
+<th>Date</th>
+<td>15 August 2026</td>
+</tr>
+
+<tr>
+<th>Time</th>
+<td>9:00 AM - 5:00 PM</td>
+</tr>
+
+<tr>
+<th>Venue</th>
+<td>College Auditorium</td>
+</tr>
+
+<tr>
+<th>Registration Fee</th>
+<td>₹100</td>
+</tr>
+
+</table>
+
+</section>
+
+<!-- PARTICIPANT INFORMATION -->
+
+<section class="card">
+
+<h2>Participant Information</h2>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Full Name</label>
+
+<input
+type="text"
+id="name"
+placeholder="Enter Full Name"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>Roll Number</label>
+
+<input
+type="text"
+id="roll"
+placeholder="Enter Roll Number"
+required>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Gender</label>
+
+<select id="gender">
+
+<option value="">Select Gender</option>
+
+<option>Male</option>
+
+<option>Female</option>
+
+<option>Other</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>Date of Birth</label>
+
+<input
+type="date"
+id="dob">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Mobile Number</label>
+
+<input
+type="tel"
+id="mobile"
+placeholder="Enter Mobile Number"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>Email</label>
+
+<input
+type="email"
+id="email"
+placeholder="Enter Email Address"
+required>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- COLLEGE INFORMATION -->
+
+<section class="card">
+
+<h2>College Information</h2>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>College Name</label>
+
+<input
+type="text"
+id="college"
+placeholder="Enter College Name"
+required>
+
+</div>
+
+<div class="input-box">
+
+<label>University</label>
+
+<input
+type="text"
+id="university"
+placeholder="Enter University Name">
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Department</label>
+
+<select id="department">
+
+<option>Select Department</option>
+
+<option>BCA</option>
+
+<option>B.Sc Computer Science</option>
+
+<option>B.Com</option>
+
+<option>BBA</option>
+
+<option>BA</option>
+
+<option>MCA</option>
+
+<option>MBA</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>Year</label>
+
+<select id="year">
+
+<option>1st Year</option>
+
+<option>2nd Year</option>
+
+<option>3rd Year</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>City</label>
+
+<input
+type="text"
+id="city"
+placeholder="Enter City">
+
+</div>
+
+<div class="input-box">
+
+<label>State</label>
+
+<input
+type="text"
+id="state"
+placeholder="Enter State">
+
+</div>
+
+</div>
+
+</section>
+<!-- EVENT REGISTRATION -->
+
+<section class="card">
+
+<h2>Event Registration</h2>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Event Category</label>
+
+<select id="category">
+
+<option value="">Select Category</option>
+
+<option value="technical">Technical Events</option>
+
+<option value="cultural">Cultural Events</option>
+
+</select>
+
+</div>
+
+<div class="input-box">
+
+<label>Choose Event</label>
+
+<select id="event">
+
+<option value="">Select Event</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="event-card">
+
+<h3>📌 Event Information</h3>
+
+<p><strong>Event :</strong> <span id="eventName">-</span></p>
+
+<p><strong>Description :</strong></p>
+
+<p id="description">
+
+Select an event to view details.
+
+</p>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Eligibility</label>
+
+<input
+type="text"
+id="eligibility"
+readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Duration</label>
+
+<input
+type="text"
+id="duration"
+readonly>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Prize</label>
+
+<input
+type="text"
+id="prize"
+readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Venue</label>
+
+<input
+type="text"
+id="eventVenue"
+readonly>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PARTICIPATION -->
+
+<section class="card">
+
+<h2>Participation Details</h2>
+
+<label>Participation Type</label>
+
+<div class="radio-group">
+
+<label>
+
+<input
+type="radio"
+name="participation"
+value="Individual"
+checked>
+
+Individual
+
+</label>
+
+<label>
+
+<input
+type="radio"
+name="participation"
+value="Team">
+
+Team
+
+</label>
+
+</div>
+
+<div id="teamSection">
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Team Name</label>
+
+<input
+type="text"
+id="teamName"
+placeholder="Enter Team Name">
+
+</div>
+
+<div class="input-box">
+
+<label>Number of Members</label>
+
+<select id="members">
+
+<option>2</option>
+
+<option>3</option>
+
+<option>4</option>
+
+</select>
+
+</div>
+
+</div>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Team Leader Name</label>
+
+<input
+type="text"
+id="leaderName">
+
+</div>
+
+<div class="input-box">
+
+<label>Leader Mobile Number</label>
+
+<input
+type="tel"
+id="leaderMobile">
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PAYMENT -->
+
+<section class="card">
+
+<h2>Payment Information</h2>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Registration Fee</label>
+
+<input
+type="text"
+value="₹100"
+readonly>
+
+</div>
+
+<div class="input-box">
+
+<label>Payment Method</label>
+
+<select id="payment">
+
+<option>UPI</option>
+
+<option>Debit Card</option>
+
+<option>Credit Card</option>
+
+<option>Cash</option>
+
+</select>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DOCUMENTS -->
+
+<section class="card">
+
+<h2>Documents</h2>
+
+<div class="row">
+
+<div class="input-box">
+
+<label>Upload Student ID</label>
+
+<input
+type="file"
+id="studentId">
+
+</div>
+
+<div class="input-box">
+
+<label>Emergency Contact Number</label>
+
+<input
+type="tel"
+id="emergency">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- HOW DID YOU HEAR -->
+
+<section class="card">
+
+<h2>How did you hear about SparkX?</h2>
+
+<select id="source">
+
+<option>Instagram</option>
+
+<option>LinkedIn</option>
+
+<option>WhatsApp</option>
+
+<option>Friend</option>
+
+<option>Faculty</option>
+
+<option>College Website</option>
+
+<option>Other</option>
+
+</select>
+
+</section>
+
+<!-- NOTES -->
+
+<section class="card">
+
+<h2>Special Requirements</h2>
+
+<textarea
+
+id="notes"
+
+rows="5"
+
+placeholder="Write here if you have any special requirements...">
+
+</textarea>
+
+</section>
+
+<!-- DECLARATION -->
+
+<section class="card">
+
+<div class="checkbox">
+
+<input
+type="checkbox"
+required>
+
+<span>
+
+I confirm that all the above information is correct.
+
+</span>
+
+</div>
+
+<button
+
+type="submit"
+
+class="register-btn">
+
+🚀 Register Now
+
+</button>
+
+</section>
+
+</form>
+
+<footer>
+
+<p>
+
+© 2026 SparkX | Aditya Degree College, Kakinada
+
+</p>
+
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
